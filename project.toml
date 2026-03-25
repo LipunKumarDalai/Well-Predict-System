@@ -1,0 +1,12 @@
+[project]
+name = "src"
+version - 0.0.1
+description = "Well-predict system"
+authors = [{author="Lipun Kumar Dalai", email="lipukingsman007@gmail.com"}]
+
+[tools.setuptools]
+packages = {find = {}}
+
+[tool.setuptools.dynamic]
+dependencies = {file = "requirements.txt"}
+
