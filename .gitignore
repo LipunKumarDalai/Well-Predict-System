@@ -209,3 +209,5 @@ __marimo__/
 notebooks/Data/
 notebooks/Models/
 WellPredictENV/
+notebooks/MongoDB_demo.ipynb
+data_diseases_symp.json
